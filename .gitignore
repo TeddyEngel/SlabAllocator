@@ -3,3 +3,4 @@ slaballocator.sublime-project
 build
 docs
 benchmarks/results
+.DS_Store
